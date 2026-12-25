@@ -1,0 +1,6 @@
+city,zone_id,zone_type,population,priority_level
+DemoCity,Z01,Residential,5200,2
+DemoCity,Z02,Hospital,800,5
+DemoCity,Z03,Commercial,2600,2
+DemoCity,Z04,Residential,7400,2
+DemoCity,Z05,School,1800,4

@@ -1,0 +1,7 @@
+city,zone_id,zone_type,population,priority_level
+SynthMetro,Z01,Hospital,1350,5
+SynthMetro,Z02,School,2336,4
+SynthMetro,Z03,Residential,9214,3
+SynthMetro,Z04,Residential,6409,3
+SynthMetro,Z05,Commercial,3252,2
+SynthMetro,Z06,Industrial,1792,1
